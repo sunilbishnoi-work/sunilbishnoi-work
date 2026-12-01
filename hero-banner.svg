@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" width="1200" height="236" role="img" aria-label="Sunil Bishnoi — Freelance Full-Stack Developer">
+  <defs>
+    <linearGradient id="paperBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDFCFB" />
+      <stop offset="55%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <radialGradient id="softIndigo" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="softSage" cx="88%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="warmLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+  </defs>
+
+  <!-- Warm Editorial Paper Surface -->
+  <rect width="1200" height="236" rx="16" fill="url(#paperBg)" />
+  <rect width="1200" height="236" rx="16" fill="url(#softIndigo)" />
+  <rect width="1200" height="236" rx="16" fill="url(#softSage)" />
+  <rect x="1" y="1" width="1198" height="234" rx="15" fill="none" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Subtle top accent bar -->
+  <rect x="560" y="28" width="80" height="3.5" rx="2" fill="url(#warmLine)" />
+
+  <!-- Availability Pill -->
+  <rect x="500" y="46" width="200" height="28" rx="14" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1" />
+  <circle cx="519" cy="60" r="4" fill="#10B981" />
+  <text x="608" y="64" text-anchor="middle" fill="#047857" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.6">OPEN FOR FREELANCE</text>
+
+  <!-- Centered Name -->
+  <text x="600" y="122" text-anchor="middle" fill="#1E293B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.8">Sunil Bishnoi</text>
+
+  <!-- Clean Tagline -->
+  <text x="600" y="158" text-anchor="middle" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500">Freelance Full-Stack Developer  •  Web Apps, Databases &amp; Automation</text>
+
+  <!-- Subtle Location & Contact -->
+  <text x="600" y="198" text-anchor="middle" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">India   •   sunilbishnoi.co.in   •   contact@sunilbishnoi.co.in</text>
+</svg>
